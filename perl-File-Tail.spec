@@ -3,11 +3,11 @@
 Summary:	File::Tail module for Perl
 Name:		perl-%{modname}
 Version:	1.3
-Release:	2
+Release:	3
 License:	GPLv2 or Artistic
 Group:		Development/Perl
 Source0:	http://search.cpan.org/CPAN/authors/id/M/MG/MGRABNAR/%{modname}-%{version}.tar.gz
-Url:		https://search.cpan.org/dist/%{modname}/
+Url:		https://metacpan.org/dist/File-Tail
 Requires:	perl
 BuildRequires:	make
 BuildRequires:	perl-devel perl-Time-HiRes
